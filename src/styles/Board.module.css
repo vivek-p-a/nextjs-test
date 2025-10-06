@@ -449,7 +449,7 @@
   border-radius: 8px;
   color: #fff;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 400;
   cursor: pointer;
   transition: background 0.2s;
 }
@@ -586,7 +586,7 @@
   border-radius: 6px;
   color: #fff;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 400;
   cursor: pointer;
 }
 
@@ -598,7 +598,7 @@
   border-radius: 6px;
   color: #f8fafc;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 400;
   cursor: pointer;
 }
 
